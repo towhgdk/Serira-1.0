@@ -1,6 +1,6 @@
-https://drive.google.com/file/d/1V1VTZ7MZ8OVB1dZhYXAnTz0G9yX-7bbl/view?usp=drive_link
+https://drive.google.com/file/d/1fW1poYgKY5bV54E4WPztg7SWAG4_tBav/view?usp=drive_link
 
-위는 파일 다운 링크
+위는 파일 다운 링크 (올린 소스코드와 다를지도? 문외한이라 깃헙 업로드 방법부터 잘 모름)
 
 힘들어서 이정도만 해둘래염
 
